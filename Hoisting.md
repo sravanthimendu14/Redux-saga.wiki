@@ -39,4 +39,8 @@ In JavaScript, function hoisting allows us to call the function before its decla
 OUTPUT: TEST TEST Function
 
 
+![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/b163f2bf-fcc8-4d06-9572-8a8e7fb9adf6)
+
+
+
 
