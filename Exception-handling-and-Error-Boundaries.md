@@ -14,3 +14,8 @@ An error boundary is a React-specific feature that wraps a component and prevent
 2. Error boundaries can make it difficult to debug errors. 
 3. Error boundaries can’t catch errors that occur in event handlers such as onClick and onChange.
 
+### When Should You Use Try...Catch?
+* To handle errors in specific blocks of code.
+* To handle errors in event handlers.
+* To handle errors in server-side rendering.
+
