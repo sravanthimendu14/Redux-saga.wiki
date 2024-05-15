@@ -1,13 +1,8 @@
 ### React 18 New Features 
 * Concurrent Features
-* Transitions           
+* Transitions 
+* Automatic Batching          
 * Suspense on the server
-
-
-### React 18 Improvements
-* Automatic Batching
-* Better Rendering
-* Performance
 
 ###  Automatic Batching:
 
