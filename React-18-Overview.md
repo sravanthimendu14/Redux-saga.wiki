@@ -18,3 +18,11 @@ In React, batching helps to reduce the number of re-renders that happen when a s
 However, state updates that happened outside of event handlers were not batched. For example, if you had a promise or were making a network call, the state updates would not be batched. 
 
 ![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/84fc1643-20a9-4a7d-9a4c-3fd985dbb732)
+
+
+**Concurring:**
+In React 18 with concurrent rendering, React can interrupt, pause, resume, or abandon a render. This allows React to respond to the user interaction quickly even if it is in the middle of a heavy rendering task.
+
+Before React 18, rendering was a single, uninterrupted, synchronous transaction and once rendering started, it couldn’t be interrupted.
+
+Concurrency is a foundational update to React’s rendering mechanism. Concurrency allows React to interrupt rendering.
