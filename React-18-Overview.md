@@ -20,7 +20,7 @@ However, state updates that happened outside of event handlers were not batched.
 ![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/84fc1643-20a9-4a7d-9a4c-3fd985dbb732)
 
 
-**Concurring:**
+**Concurrency:**
 In React 18 with concurrent rendering, React can interrupt, pause, resume, or abandon a render. This allows React to respond to the user interaction quickly even if it is in the middle of a heavy rendering task.
 
 Before React 18, rendering was a single, uninterrupted, synchronous transaction and once rendering started, it couldn’t be interrupted.
