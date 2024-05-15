@@ -26,3 +26,13 @@ In React 18 with concurrent rendering, React can interrupt, pause, resume, or ab
 Before React 18, rendering was a single, uninterrupted, synchronous transaction and once rendering started, it couldn’t be interrupted.
 
 Concurrency is a foundational update to React’s rendering mechanism. Concurrency allows React to interrupt rendering.
+
+**Transitions:**
+Transitions can be used to mark UI updates that do not need urgent resources for updating.
+You can mark updates as non-urgent by using **startTransition**
+
+These non-urgent updates are called transitions. By marking non-urgent UI updates as "transitions", React will know which updates to **prioritize**. This makes it easier to optimize rendering and get rid of stale rendering.
+
+![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/d7f31a4e-db8e-4531-811d-35fe9e972ebd)
+
+
