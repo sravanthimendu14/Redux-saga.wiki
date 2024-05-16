@@ -8,3 +8,7 @@
 ReactDOM.createRoot(document.getElementById('root')!).render(
 // render the file
 )
+
+**Error: ENOENT: no such file or directory, open 'C:\redux-toolkit\updateversion17_18\version-update\node_modules\react-dom\index.js'**
+
+![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/8074a0de-111e-41fd-837b-0568b42f39e9)
