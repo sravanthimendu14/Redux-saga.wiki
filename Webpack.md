@@ -1,3 +1,5 @@
+**Link**: https://www.educative.io/answers/how-to-create-a-react-application-with-webpack
+
 **Webpack** is a popular module bundler for JavaScript applications. Its primary purpose is to take JavaScript modules, along with their dependencies (such as CSS, images, and fonts), and bundle them together into optimized bundles suitable for deployment in a web browser.
 
  **when to use webpack**:  it's typically used in projects where you have a complex JavaScript codebase with multiple modules and dependencies.
