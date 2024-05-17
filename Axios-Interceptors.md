@@ -6,6 +6,10 @@ Axios comes with a feature called Interceptors that allows our app to intercept 
 
 Interceptors provide a convenient and standardized way to intercept and modify HTTP requests and responses, improving code readability, maintainability, and reusability.
 
+**What Are Axios Interceptors?**
+
+Axios interceptors are functions that Axios calls for every request or response. Essentially, these interceptors give you the ability to run your code or modify the request/response before the request is sent or before the promise is returned to the client code. This feature is particularly useful for logging, authentication, and handling errors uniformly across all API calls.
+
 **Advantages of Using Axios Interceptors**:
 
 1. Centralized Request/Response Handling: 
