@@ -16,5 +16,6 @@ Vite allows you to bootstrap a range of project types, not just React. Currently
 
 **When Should You Use Vite?**
 
-If you build more complex apps, you can work with the Vite, since it speeds up development.
-If you wish to experiment with different frameworks under a single CLI, go ahead with Vite as it has support for several frameworks.
+1. If you build more complex apps, you can work with the Vite, since it speeds up development.
+
+2. If you wish to experiment with different frameworks under a single CLI, go ahead with Vite as it has support for several frameworks.
