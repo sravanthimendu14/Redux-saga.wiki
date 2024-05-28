@@ -16,6 +16,8 @@ Axios interceptors are functions that Axios calls for every request or response.
 2. Automatic Token Refresh
 3. Error Handling
 4. Enhancing Data
+5. Loading
+6. Authentication
 
 
 ![image](https://github.com/sravanthimendu14/React-Vite/assets/155073505/6a22f500-9c32-46a2-90a7-41eed440e6ef)
