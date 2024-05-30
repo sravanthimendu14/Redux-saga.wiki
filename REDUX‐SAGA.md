@@ -19,3 +19,14 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 **put**: This effect is used to dispatch an action to the Redux store. It's similar to dispatch in Redux.
 
 **takeEvery**: This is a Redux Saga helper function that watches for dispatched actions and runs the provided saga each time the action is dispatched.
+
+
+**summary:**
+
+* **yield** pauses and resumes generator functions.
+
+* **call** makes asynchronous function calls, often to APIs.
+
+* **put** dispatches actions to the Redux store.
+
+* **takeEvery** listens for specified actions and triggers corresponding saga functions.
