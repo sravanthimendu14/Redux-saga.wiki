@@ -24,6 +24,8 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 
  Redux reducers must be pure functions (they should only derive the new state from the previous state and the action, without causing side effects), handling side effects directly in reducers is not recommended. Instead, side effects are managed in middleware. Redux Saga is one such middleware designed to handle complex side effects efficiently.
 
+**generator functions**:  in Redux Saga provides a powerful way to manage asynchronous workflows declaratively, making the code more readable, testable, and maintainable. The ability to pause and resume execution, handle errors gracefully, and manage complex async logic makes generator functions a perfect fit for handling side effects in Redux.
+
 
 **summary:**
 
