@@ -1,5 +1,6 @@
 Link : https://www.javatpoint.com/what-is-redux-saga
 
+
 Middlewares are used to handle api calls and async calls in a smoother way.
 
 Saga comes in between Action and reducer.
@@ -19,6 +20,9 @@ Redux Saga uses the ES6 generator function for asynchronous calls. These generat
 **put**: This effect is used to dispatch an action to the Redux store. It's similar to dispatch in Redux.
 
 **takeEvery**: This is a Redux Saga helper function that watches for dispatched actions and runs the provided saga each time the action is dispatched.
+
+
+ Redux reducers must be pure functions (they should only derive the new state from the previous state and the action, without causing side effects), handling side effects directly in reducers is not recommended. Instead, side effects are managed in middleware. Redux Saga is one such middleware designed to handle complex side effects efficiently.
 
 
 **summary:**
