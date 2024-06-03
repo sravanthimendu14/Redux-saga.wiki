@@ -26,3 +26,8 @@ Lifecycle Methods:
 * To handle errors in event handlers.
 * To handle errors in server-side rendering.
 
+**Key Differences and Complementary Use**
+
+* **Exception Handling:** A language-level feature used for managing errors within the scope of functions or blocks of code. It deals with errors at the level of code execution and is not specific to any framework or library.
+* **Error Boundaries:** A React-specific mechanism that deals with errors at the component level. It ensures that errors in the component tree do not crash the entire application and provides a way to display a fallback UI.
+
