@@ -37,6 +37,8 @@ These non-urgent updates are called transitions. By marking non-urgent UI update
 
 **Suspense on the server**:
 
+Suspense for Data Fetching: You can now use Suspense to handle asynchronous operations like data fetching more effectively, enabling components to "wait" for data before rendering.
+
 Suspense is a React feature that allows developers to display a temporary or "fallback" UI while waiting for data to load. Once the data is loaded the component that needed the data is rendered.
 
 The Suspense component receives two props, children and fallback. It then renders fallback until all the data required by children is available and children can be rendered.
