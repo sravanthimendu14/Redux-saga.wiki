@@ -4,6 +4,13 @@ Link: https://builtin.com/software-engineering-perspectives/react-error-boundary
 ### WHAT IS AN ERROR BOUNDARY IN REACT?
 An error boundary is a React-specific feature that wraps a component and prevents any errors from spreading to other parts of the application and crashing it. 
 
+**Key Concepts of Error Boundaries**:
+
+* **Component Class:** Error boundaries must be class components. Functional components cannot be error boundaries.
+Lifecycle Methods:
+* **static getDerivedStateFromError(error)**: Used to update the state so the next render shows a fallback UI.
+* **componentDidCatch(error, errorInfo)**: Used to log error information.
+
 ### When Should You use error boundary?
 1. To protect critical components from crashing the entire application.
 2. To handle errors in asynchronous operations, such as network requests.
